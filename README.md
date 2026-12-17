@@ -30,61 +30,35 @@ The circuit closed-loop voltage gain is ACL = 1 + ( RF / R1)
 ### DIFFERENTIAL AMPLIFIER :
 A circuit that amplifies that amplifies the difference between two input signals is called as differential amplifier. It is useful in instrumentation amplifier. If the two input signals are the same, the output should be zero. Differential amplifier with a single op-amp has the exact gain of an inverting amplifier and it is given as
 
-# MODEL GRAPH
-<img width="585" height="360" alt="image" src="https://github.com/user-attachments/assets/3cc336e5-ae5b-4863-b1e7-b37fdacffe09" />
+## INVERTING
 
-### PRACTICAL GRAPH
-<img width="898" height="521" alt="image" src="https://github.com/user-attachments/assets/f33e632d-7c18-4acf-8de3-9d074cc64b7b" />
+<img width="852" height="1280" alt="image" src="https://github.com/user-attachments/assets/37eae615-d4ae-4a7c-8e74-fd15f13dfc6f" />
 
-### CIRCUIT DIAGRAM
-<img width="823" height="413" alt="image" src="https://github.com/user-attachments/assets/40b30529-0256-450d-8fd1-7c690ff205a0" />
-
-### INVERING AMPLIFIER
-
-
-<img width="684" height="390" alt="image" src="https://github.com/user-attachments/assets/84b7312f-21eb-4ea4-be4b-45ee9af758fc" />
 
 ### TABULATION
 | S.No | Vin (volts) | Time (ms) | Vo (Theoretical) [V] | Vo (Practical) [V] |
 |------|-------------|-----------|-----------------------|---------------------|
 | 1    |    540mV    |  0.30ms   |         5.5V          |        4.1V         |
-| 2    |    940mV    |  0.30ms   |           9.4V        |        9.00V        |
+| 2    |    940mV    |  0.30ms   |           9.4V        |        9.1V        |
 
-<img width="702" height="616" alt="image" src="https://github.com/user-attachments/assets/2e2eb911-da7a-435b-8a31-910bbcc17912" />
 
-# MODEL GRAPH
-<img width="667" height="445" alt="image" src="https://github.com/user-attachments/assets/12729150-ffab-409c-ac6c-c1992b42b9c4" />
 
-### PRACTICAL GRAPH
-<img width="990" height="929" alt="image" src="https://github.com/user-attachments/assets/833f76e5-c185-4558-becb-92e47f9940d4" />
+## NON-INVERING AMPLIFIER
+<img width="762" height="1280" alt="image" src="https://github.com/user-attachments/assets/2c6dc607-3412-425a-afa8-7a3f80bcbe94" />
 
-### CIRCUIT DIAGRAM
-<img width="1167" height="633" alt="image" src="https://github.com/user-attachments/assets/5b777083-3563-4250-9c9b-c0c2640fb4db" />
-
-### NON-INVERING AMPLIFIER
-
-<img width="880" height="470" alt="image" src="https://github.com/user-attachments/assets/d84d7825-63fb-4b6b-af40-904567fc3019" />
 
 ### TABULATION
 | S.No | Vin (volts) | Time (ms) | Vo (Theoretical) [V] | Vo (Practical) [V] |
 |------|-------------|-----------|-----------------------|---------------------|
 | 1    |     960mV   |  0.303ms  |      10.56mV          |       12.96V        |
 
-<img width="575" height="485" alt="image" src="https://github.com/user-attachments/assets/0b4e6a38-fa84-47f0-a5a4-f640d5a88ad2" />
-
-# MODEL GRAPH
-<img width="940" height="401" alt="image" src="https://github.com/user-attachments/assets/9a1a005e-447f-498f-b473-ebf591512669" />
-
-### PRACTICAL GRAPH
-<img width="898" height="1192" alt="image" src="https://github.com/user-attachments/assets/17f653b7-796f-45ff-bd4a-5271dd523c59" />
+<img width="926" height="1280" alt="image" src="https://github.com/user-attachments/assets/c788b9d1-12b0-45a6-8ced-2a7806e78d27" />
 
 
-### CIRCUIT DIAGRAM
-<img width="850" height="484" alt="image" src="https://github.com/user-attachments/assets/f7d40b3e-f5ae-40f1-8b9e-6247bcc84c89" />
+## DIFFERENTIAL  AMPLIFIER
 
-### DIFFERENTIAL  AMPLIFIER
+<img width="715" height="1280" alt="image" src="https://github.com/user-attachments/assets/0d65bb17-be30-4494-bca6-e026ed19af26" />
 
-<img width="940" height="614" alt="image" src="https://github.com/user-attachments/assets/b7b51220-5031-44de-be37-2d8e2962fa49" />
 
 ### TABULATION
 | S.No | V1 (volts) | V2 (volts) | Vo (Theoretical) [V] | Vo (Practical) [V] |
@@ -92,7 +66,8 @@ A circuit that amplifies that amplifies the difference between two input signals
 | 1    |    3.8      |    6.6    |        2.8            |      2.52           |
 | 2    |    4.5      |    8.2    |        3.7            |      3.71           |
 
-<img width="746" height="415" alt="image" src="https://github.com/user-attachments/assets/d549a2f8-4cd4-4bef-8fa4-8f2b009a57a3" />
+
+<img width="852" height="1280" alt="image" src="https://github.com/user-attachments/assets/23e39925-d689-445c-b7aa-513ab89cb472" />
 
 
 ### PROCEDURE:
